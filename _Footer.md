@@ -1,1 +1,1 @@
-Este es un pie de página
+Derechos reservados, 2023
