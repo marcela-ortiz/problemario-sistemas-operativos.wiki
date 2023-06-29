@@ -1,1 +1,1 @@
-Derechos reservados, 2023
+Derechos reservados, 2023. Contacto mortiz@uaslp.mx
